@@ -1,12 +1,12 @@
 # HandControl macOS — Gesture CV Mode
 
-Simple, fast, **no-pointer** Computer Vision mode for **MacBook Pro (M1 Pro)** supporting both the **built-in FaceTime HD Camera** and your **Sony ZV-E10**.
+Simple, fast, **no-pointer** Computer Vision mode for **MacBook Pro (M1 Pro)** supporting both the **built-in FaceTime HD Camera**.
 
 Press **`Command + A`** anywhere on macOS to open Computer Vision Mode!
 
 ---
 
-## The 4 Gestures
+### The 4 Gestures
 
 | Hand Sign | Action |
 | --- | --- |
@@ -17,23 +17,6 @@ Press **`Command + A`** anywhere on macOS to open Computer Vision Mode!
 
 ---
 
-## Run It
-
-```bash
-cd /Users/apple/.gemini/antigravity/scratch/hand-control-mac
-
-# 1. Start the Command + A global hotkey launcher (keep running in background)
-/opt/homebrew/bin/python3.11 hotkey_launcher.py
-
-# Tip: if you want to keep Cmd+A for Select All, use Cmd+Shift+A or Cmd+Option+A:
-/opt/homebrew/bin/python3.11 hotkey_launcher.py --shift
-/opt/homebrew/bin/python3.11 hotkey_launcher.py --option
-
-# Or launch CV Mode directly:
-/opt/homebrew/bin/python3.11 run.py
-# Prefer Sony ZV-E10 / external camera:
-/opt/homebrew/bin/python3.11 run.py --external
-```
 
 ### Window Shortcuts
 - `C` — Switch between FaceTime HD and Sony ZV-E10

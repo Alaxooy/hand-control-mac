@@ -1,0 +1,4 @@
+# Core dependencies (already installed in /opt/homebrew/bin/python3.11)
+opencv-python>=4.8
+mediapipe==0.10.9
+numpy>=1.24
